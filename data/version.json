@@ -1,11 +1,11 @@
 {
   "v": 2,
-  "updated_at": "2026-11-03T17:53:47.645Z",
-  "generado_ms": 1793728427645,
-  "productos": 8821,
-  "consumos_ciot": 37652,
-  "lineas_pedidos": 10311,
-  "remitos_transporte": 2450,
-  "bytes_gz": 1675002,
-  "bytes_json": 11030733
+  "updated_at": "2026-11-27T19:56:58.167Z",
+  "generado_ms": 1795809418167,
+  "productos": 8845,
+  "consumos_ciot": 36953,
+  "lineas_pedidos": 10728,
+  "remitos_transporte": 2492,
+  "bytes_gz": 1674865,
+  "bytes_json": 10993876
 }
